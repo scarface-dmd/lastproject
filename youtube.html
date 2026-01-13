@@ -1,0 +1,1371 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Riswar Hasan | රටවිරු අපේ අයිතිය</title>
+
+  <!-- Google Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+  <style>
+    :root {
+      --primary: #e50914;
+      --dark: #0f0f0f;
+      --light: #ffffff;
+      --gray: #cfcfcf;
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Poppins', sans-serif;
+    }
+
+    body {
+      background: var(--dark);
+      color: var(--light);
+      scroll-behavior: smooth;
+    }
+
+    /* NAVBAR */
+    header {
+      position: fixed;
+      top: 0;
+      width: 100%;
+      background: rgba(0,0,0,0.7);
+      backdrop-filter: blur(10px);
+      z-index: 1000;
+    }
+
+    .nav {
+      max-width: 1200px;
+      margin: auto;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 15px 20px;
+    }
+
+    .logo {
+      font-size: 1.4rem;
+      font-weight: 700;
+      color: var(--primary);
+    }
+
+    .nav ul {
+      list-style: none;
+      display: flex;
+      gap: 25px;
+    }
+
+    .nav ul li a {
+      color: var(--light);
+      text-decoration: none;
+      font-size: 0.95rem;
+    }
+
+    .nav ul li a:hover {
+      color: var(--primary);
+    }
+
+    .toggle {
+      background: none;
+      border: 1px solid var(--gray);
+      color: var(--light);
+      padding: 5px 10px;
+      cursor: pointer;
+    }
+
+    /* HERO */
+    .hero {
+      height: 100vh;
+      background: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)),
+        url('https://images.unsplash.com/photo-1521737604893-d14cc237f11d?auto=format&fit=crop&w=1600&q=80') center/cover no-repeat;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      padding: 20px;
+    }
+
+    .hero h1 {
+      font-size: 3rem;
+      animation: fadeUp 1.2s ease;
+    }
+
+    .hero span {
+      color: var(--primary);
+    }
+
+    .hero p {
+      max-width: 650px;
+      margin: 20px auto;
+      color: var(--gray);
+      animation: fadeUp 1.6s ease;
+    }
+
+    .btn {
+      display: inline-block;
+      margin-top: 20px;
+      padding: 12px 30px;
+      background: var(--primary);
+      color: var(--light);
+      text-decoration: none;
+      border-radius: 30px;
+      animation: fadeUp 2s ease;
+    }
+
+    /* SECTIONS */
+    section {
+      padding: 90px 20px;
+      max-width: 1200px;
+      margin: auto;
+    }
+
+    .section-title {
+      text-align: center;
+      margin-bottom: 50px;
+    }
+
+    .section-title h2 {
+      font-size: 2rem;
+      margin-bottom: 10px;
+    }
+
+    .section-title p {
+      color: var(--gray);
+    }
+
+    /* ABOUT */
+    .about {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 40px;
+      align-items: center;
+    }
+
+    .about img {
+      width: 100%;
+      border-radius: 15px;
+    }
+
+    /* VIDEOS */
+    .videos {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 25px;
+    }
+
+    .videos iframe {
+      width: 100%;
+      height: 200px;
+      border-radius: 15px;
+    }
+
+    /* STATS */
+    .stats {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 20px;
+      text-align: center;
+    }
+
+    .stat {
+      background: #1a1a1a;
+      padding: 30px;
+      border-radius: 15px;
+      transition: transform 0.3s;
+    }
+
+    .stat:hover {
+      transform: translateY(-10px);
+    }
+
+    .stat h3 {
+      color: var(--primary);
+      font-size: 2rem;
+    }
+
+    /* CONTACT */
+    form {
+      max-width: 500px;
+      margin: auto;
+      display: flex;
+      flex-direction: column;
+      gap: 15px;
+    }
+
+    form input, form textarea {
+      padding: 12px;
+      border-radius: 10px;
+      border: none;
+      outline: none;
+    }
+
+    /* FOOTER */
+    footer {
+      text-align: center;
+      padding: 20px;
+      background: #000;
+      color: var(--gray);
+    }
+
+    /* ANIMATION */
+    @keyframes fadeUp {
+      from { opacity: 0; transform: translateY(30px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    /* DARK MODE */
+    body.light {
+      background: #f4f4f4;
+      color: #111;
+    }
+
+    body.light header { background: rgba(255,255,255,0.8); }
+    body.light .stat { background: #fff; }
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+  
+
+    .about-text {
+  animation: fadeUp 1.2s ease;
+}
+
+.about-text .highlight {
+  font-size: 1.05rem;
+  margin-bottom: 15px;
+  color: #f1f1f1;
+}
+
+.about-cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 15px;
+  margin-top: 20px;
+}
+
+.about-card {
+  background: #1a1a1a;
+  padding: 20px;
+  border-radius: 15px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.about-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 10px 25px rgba(0,0,0,0.4);
+}
+
+.about-card h4 {
+  margin-bottom: 8px;
+  color: var(--primary);
+  font-size: 0.95rem;
+}
+
+.about-card p {
+  font-size: 0.85rem;
+  color: var(--gray);
+}
+
+.about-actions {
+  margin-top: 25px;
+  display: flex;
+  gap: 15px;
+  flex-wrap: wrap;
+}
+
+.btn.outline {
+  background: transparent;
+  border: 1px solid var(--primary);
+  color: var(--primary);
+}
+
+
+
+
+
+
+
+
+.video-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 25px;
+}
+
+.video-card {
+  background: #1a1a1a;
+  border-radius: 15px;
+  overflow: hidden;
+  cursor: pointer;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  opacity: 0;
+  transform: translateY(30px);
+}
+
+.video-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 12px 25px rgba(0,0,0,0.5);
+}
+
+.video-card img {
+  width: 100%;
+  display: block;
+}
+
+.video-info {
+  padding: 12px;
+}
+
+.video-info h4 {
+  font-size: 1rem;
+  color: var(--primary);
+  margin-bottom: 4px;
+}
+
+.video-info p {
+  font-size: 0.85rem;
+  color: var(--gray);
+}
+
+/* Modal */
+.modal {
+  display: none;
+  position: fixed;
+  z-index: 10000;
+  left: 0;
+  top: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0,0,0,0.9);
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+}
+
+.modal iframe {
+  width: 80%;
+  height: 60%;
+  border: none;
+  border-radius: 15px;
+}
+
+.close {
+  position: absolute;
+  top: 20px;
+  right: 30px;
+  color: var(--light);
+  font-size: 2rem;
+  cursor: pointer;
+  transition: color 0.3s;
+}
+
+.close:hover {
+  color: var(--primary);
+}
+
+.video-action {
+  text-align: center;
+  margin-top: 25px;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+.mission-wrap {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 40px;
+  align-items: center;
+}
+
+.mission-cards {
+  display: grid;
+  gap: 20px;
+}
+
+.mission-card {
+  background: #1a1a1a;
+  padding: 25px;
+  border-radius: 18px;
+  border-left: 4px solid var(--primary);
+  opacity: 0;
+  transform: translateY(30px);
+  transition: transform 0.4s ease, box-shadow 0.4s ease;
+}
+
+.mission-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 15px 30px rgba(0,0,0,0.4);
+}
+
+.mission-card h3 {
+  margin-bottom: 10px;
+  color: var(--primary);
+  font-size: 1.1rem;
+}
+
+.mission-card p {
+  font-size: 0.9rem;
+  color: var(--gray);
+  line-height: 1.6;
+}
+
+.mission-image {
+  position: relative;
+  opacity: 0;
+  transform: scale(0.9);
+}
+
+.mission-image img {
+  width: 100%;
+  border-radius: 20px;
+}
+
+.mission-badge {
+  position: absolute;
+  bottom: 15px;
+  right: 15px;
+  background: var(--primary);
+  color: #fff;
+  padding: 8px 14px;
+  border-radius: 20px;
+  font-size: 0.75rem;
+}
+
+
+
+
+
+
+
+
+
+
+.content-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 25px;
+  margin-top: 30px;
+}
+
+.content-card {
+  background: #1a1a1a;
+  padding: 25px;
+  border-radius: 18px;
+  text-align: center;
+  transition: transform 0.4s ease, box-shadow 0.4s ease;
+  opacity: 0;
+  transform: translateY(30px);
+}
+
+.content-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 12px 25px rgba(0,0,0,0.5);
+}
+
+.content-card .icon {
+  font-size: 2rem;
+  margin-bottom: 12px;
+  color: var(--primary);
+}
+
+.content-card h4 {
+  font-size: 1rem;
+  margin-bottom: 8px;
+  color: var(--primary);
+}
+
+.content-card p {
+  font-size: 0.85rem;
+  color: var(--gray);
+  line-height: 1.5;
+}
+
+
+
+
+
+
+
+
+
+
+
+#stats {
+  padding-top: 80px;
+}
+
+.stats-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 25px;
+  text-align: center;
+  margin-top: 30px;
+}
+
+.stat-card {
+  background: #1a1a1a;
+  padding: 25px;
+  border-radius: 18px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  opacity: 0;
+  transform: translateY(30px);
+}
+
+.stat-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 12px 25px rgba(0,0,0,0.5);
+}
+
+.stat-card h3 {
+  font-size: 2rem;
+  color: var(--primary);
+  margin-bottom: 8px;
+}
+
+.stat-card p {
+  color: var(--gray);
+  font-size: 0.9rem;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+.contact-wrap {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 40px;
+  margin-top: 30px;
+  align-items: start;
+}
+
+.contact-info {
+  display: grid;
+  gap: 20px;
+}
+
+.info-card {
+  background: #1a1a1a;
+  padding: 20px;
+  border-radius: 15px;
+  text-align: center;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  opacity: 0;
+  transform: translateY(30px);
+}
+
+.info-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 12px 25px rgba(0,0,0,0.4);
+}
+
+.info-card h4 {
+  color: var(--primary);
+  margin-bottom: 8px;
+}
+
+.info-card p {
+  color: var(--gray);
+  font-size: 0.85rem;
+}
+
+.contact-form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  opacity: 0;
+  transform: translateY(30px);
+  transition: all 0.5s ease;
+}
+
+.contact-form input,
+.contact-form textarea {
+  padding: 12px 15px;
+  border-radius: 12px;
+  border: none;
+  outline: none;
+  font-size: 0.9rem;
+  background: #121212;
+  color: var(--light);
+}
+
+.contact-form input::placeholder,
+.contact-form textarea::placeholder {
+  color: var(--gray);
+}
+
+.contact-form button {
+  padding: 12px 25px;
+  border-radius: 25px;
+  background: var(--primary);
+  color: var(--light);
+  border: none;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.contact-form button:hover {
+  background: #ff1a1a;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+footer {
+  background: #0f0f0f;
+  color: var(--gray);
+  padding: 50px 20px 20px 20px;
+  font-size: 0.85rem;
+  opacity: 0;
+  transform: translateY(30px);
+  transition: all 0.6s ease;
+}
+
+.footer-wrap {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  max-width: 1200px;
+  margin: auto;
+  gap: 30px;
+}
+
+.footer-left, .footer-center, .footer-right {
+  flex: 1;
+  min-width: 220px;
+}
+
+.footer-left h3 {
+  color: var(--primary);
+  margin-bottom: 8px;
+}
+
+.footer-left p {
+  margin-bottom: 8px;
+}
+
+.contact-footer p {
+  font-size: 0.8rem;
+  margin-bottom: 5px;
+}
+
+.footer-center h4,
+.footer-right h4 {
+  color: var(--primary);
+  margin-bottom: 10px;
+}
+
+.footer-center ul {
+  list-style: none;
+  padding: 0;
+}
+
+.footer-center ul li {
+  margin-bottom: 6px;
+}
+
+.footer-center ul li a {
+  text-decoration: none;
+  color: var(--gray);
+  transition: color 0.3s ease;
+}
+
+.footer-center ul li a:hover {
+  color: var(--primary);
+}
+
+.socials a {
+  color: var(--gray);
+  text-decoration: none;
+  margin-right: 15px;
+  font-weight: 500;
+  transition: color 0.3s ease, transform 0.3s ease;
+}
+
+.socials a:hover {
+  color: var(--primary);
+  transform: translateY(-3px);
+}
+
+.footer-bottom {
+  text-align: center;
+  margin-top: 25px;
+  border-top: 1px solid #222;
+  padding-top: 15px;
+  font-size: 0.75rem;
+  color: var(--gray);
+}
+
+/* Responsive */
+@media(max-width:768px){
+  .footer-wrap {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+  
+  .socials a {
+    margin: 5px 10px;
+  }
+
+  .footer-center ul li {
+    display: inline-block;
+    margin: 0 10px 8px 0;
+  }
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* CSS */
+.nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 20px;
+  background-color: #161616;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.nav .logo {
+  font-size: 1.5rem;
+  font-weight: bold;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+}
+
+.nav-links li a {
+  text-decoration: none;
+  color: #333;
+  font-weight: 500;
+}
+
+.nav-icons {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.toggle {
+  font-size: 1.2rem;
+  cursor: pointer;
+  background: none;
+  border: none;
+}
+
+.hamburger {
+  display: none;
+  flex-direction: column;
+  cursor: pointer;
+  gap: 4px;
+}
+
+.hamburger span {
+  width: 25px;
+  height: 3px;
+  background-color: #333;
+  border-radius: 2px;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .nav-links {
+    position: absolute;
+    top: 60px;
+    right: -100%;
+    width: 200px;
+    flex-direction: column;
+    background-color: #1d1c1c;
+    padding: 20px;
+    gap: 15px;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.2);
+    transition: right 0.3s ease-in-out;
+  }
+
+  .nav-links.active {
+    right: 0;
+  }
+
+  .hamburger {
+    display: flex;
+  }
+}
+
+  </style>
+</head>
+<body>
+
+<header>
+  <!-- HTML -->
+<nav class="nav">
+  <div class="logo">Riswar Hasan</div>
+  <ul class="nav-links">
+    <li><a href="#home">Home</a></li>
+    <li><a href="#about">About</a></li>
+    <li><a href="#videos">Videos</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+  <div class="nav-icons">
+    <button class="toggle" onclick="toggleMode()">🌙</button>
+    <div class="hamburger" onclick="toggleMenu()">
+      <span></span>
+      <span></span>
+      <span></span>
+    </div>
+  </div>
+</nav>
+<script>
+  /* JS */
+function toggleMenu() {
+  const navLinks = document.querySelector('.nav-links');
+  navLinks.classList.toggle('active');
+}
+
+function toggleMode() {
+  document.body.classList.toggle('dark-mode');
+}
+
+</script>
+</header>
+
+<section class="hero" id="home">
+  <div>
+    <h1><span>රටවිරු අපේ අයිතිය</span></h1>
+    <p>YouTube channel focused on awareness, patriotism, social responsibility and truth-based content by Riswar Hasan.</p>
+    <a class="btn" href="https://www.youtube.com/@RiswarHasan" target="_blank">Subscribe Channel</a>
+  </div>
+</section>
+
+<section id="about">
+  <div class="section-title">
+    <h2>About Channel</h2>
+    <p>Who we are, what we cover & how we help people</p>
+  </div>
+
+  <div class="about">
+    <img src="https://images.unsplash.com/photo-1524178232363-1fb2b075b655?auto=format&fit=crop&w=800&q=80" alt="About Channel" />
+
+    <div class="about-text">
+      <p class="highlight">
+        <strong>"රටවිරු අපේ අයිතිය"</strong> is a Sri Lankan YouTube channel created by
+        <strong>Riswar Hasan</strong> to educate and support Sri Lankans working abroad,
+        especially in Kuwait.
+      </p>
+
+      <p>
+        This channel explains <strong>Kuwait government benefits, employment rules,
+        welfare programs</strong>, and worker rights using simple language, visuals,
+        voice narration, and real-life examples.
+      </p>
+
+      <div class="about-cards">
+        <div class="about-card">
+          <h4>🇰🇼 Kuwait Government Benefits</h4>
+          <p>Official benefits, legal protections, and step-by-step guidance for expatriate workers.</p>
+        </div>
+
+        <div class="about-card">
+          <h4>💰 Kuwait Bonus & Allowances</h4>
+          <p>Salary structure, overtime, bonuses, and end-of-service benefits explained clearly.</p>
+        </div>
+
+        <div class="about-card">
+          <h4>🛡️ අස්වැසුම (Welfare Programs)</h4>
+          <p>Government welfare schemes, emergency relief, and social benefit programs.</p>
+        </div>
+
+        <div class="about-card">
+          <h4>📄 Employment & Housing Rules</h4>
+          <p>Contracts, worker rights, housing laws, employer duties, and safety standards.</p>
+        </div>
+      </div>
+
+      <div class="about-actions">
+        <a href="#videos" class="btn">Watch Videos</a>
+        <a href="https://www.youtube.com/@RiswarHasan" target="_blank" class="btn outline">Subscribe</a>
+      </div>
+    </div>
+  </div>
+</section>
+<script>
+  const cards = document.querySelectorAll('.about-card');
+
+  const revealCards = () => {
+    cards.forEach(card => {
+      const top = card.getBoundingClientRect().top;
+      if (top < window.innerHeight - 80) {
+        card.style.opacity = 1;
+        card.style.transform = 'translateY(0)';
+      }
+    });
+  };
+
+  cards.forEach(card => {
+    card.style.opacity = 0;
+    card.style.transform = 'translateY(30px)';
+  });
+
+  window.addEventListener('scroll', revealCards);
+</script>
+
+
+<section id="videos">
+  <div class="section-title">
+    <h2>Featured Videos</h2>
+    <p>Latest & trending uploads from the channel</p>
+  </div>
+
+  <div class="video-grid">
+    <div class="video-card" onclick="openModal('https://www.youtube.com/embed/xWZ1OqtXdC8')">
+      <img src="https://img.youtube.com/vi/xWZ1OqtXdC8/hqdefault.jpg" alt="Kuwait Government Benefits" />
+      <div class="video-info">
+        <h4>Kuwait Government Benefits Explained</h4>
+        <p>Complete guide for Sri Lankan workers in Kuwait</p>
+      </div>
+    </div>
+
+    <div class="video-card" onclick="openModal('https://www.youtube.com/embed/mLbv5szYOvs')">
+      <img src="https://img.youtube.com/vi/mLbv5szYOvs/hqdefault.jpg" alt="Kuwait Bonus & Allowances" />
+      <div class="video-info">
+        <h4>Kuwait Bonus & Allowances</h4>
+        <p>Salary, overtime & end-of-service benefits</p>
+      </div>
+    </div>
+
+    <div class="video-card" onclick="openModal('https://www.youtube.com/embed/uUPeh2OgI0U')">
+      <img src="https://img.youtube.com/vi/uUPeh2OgI0U/hqdefault.jpg" alt="Welfare Programs" />
+      <div class="video-info">
+        <h4>අස්වැසුම – Welfare Programs</h4>
+        <p>Government relief & social benefits explained</p>
+      </div>
+    </div>
+
+    <div class="video-card" onclick="openModal('https://www.youtube.com/embed/-uAl6un7w5Q')">
+      <img src="https://img.youtube.com/vi/-uAl6un7w5Q/hqdefault.jpg" alt="Employment & Housing Rules" />
+      <div class="video-info">
+        <h4>Employment & Housing Rules</h4>
+        <p>Legal contracts & accommodation laws</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="video-action">
+    <a href="https://www.youtube.com/@RiswarHasan" target="_blank" class="btn">View All Videos</a>
+  </div>
+</section>
+
+<!-- Modal -->
+<div id="videoModal" class="modal">
+  <span class="close" onclick="closeModal()">&times;</span>
+  <iframe id="modalIframe" src="" allowfullscreen></iframe>
+</div>
+
+<script>
+  // Scroll animation
+const videoCards = document.querySelectorAll('.video-card');
+const revealVideos = () => {
+  videoCards.forEach(card => {
+    const top = card.getBoundingClientRect().top;
+    if(top < window.innerHeight - 50){
+      card.style.opacity = 1;
+      card.style.transform = 'translateY(0)';
+    }
+  });
+};
+window.addEventListener('scroll', revealVideos);
+
+// Modal
+const modal = document.getElementById('videoModal');
+const modalIframe = document.getElementById('modalIframe');
+
+function openModal(src) {
+  modal.style.display = 'flex';
+  modalIframe.src = src + "?autoplay=1";
+}
+
+function closeModal() {
+  modal.style.display = 'none';
+  modalIframe.src = '';
+}
+
+// Close modal on outside click
+window.addEventListener('click', (e) => {
+  if(e.target === modal) closeModal();
+});
+
+</script>
+
+
+<section id="mission">
+  <div class="section-title">
+    <h2>Our Mission & Vision</h2>
+    <p>Purpose, values & long-term goals of the channel</p>
+  </div>
+
+  <div class="mission-wrap">
+    <div class="mission-cards">
+      <div class="mission-card">
+        <h3>🎯 Our Mission</h3>
+        <p>
+          To educate and empower Sri Lankan workers—especially those in Kuwait—by
+          providing accurate, responsible, and easy-to-understand digital content
+          related to government benefits, employment laws, and welfare programs.
+        </p>
+      </div>
+
+      <div class="mission-card">
+        <h3>🚀 Our Vision</h3>
+        <p>
+          To become a trusted digital platform that helps people make informed
+          decisions, protect their rights, and build a secure future through
+          truthful awareness and modern multimedia storytelling.
+        </p>
+      </div>
+    </div>
+
+    <div class="mission-image">
+      <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=800&q=80" alt="Mission and Vision">
+      <div class="mission-badge">Since 2025</div>
+    </div>
+  </div>
+</section>
+<script>
+  const missionCards = document.querySelectorAll('.mission-card');
+  const missionImage = document.querySelector('.mission-image');
+
+  const revealMission = () => {
+    missionCards.forEach(card => {
+      const top = card.getBoundingClientRect().top;
+      if (top < window.innerHeight - 80) {
+        card.style.opacity = 1;
+        card.style.transform = 'translateY(0)';
+      }
+    });
+
+    const imgTop = missionImage.getBoundingClientRect().top;
+    if (imgTop < window.innerHeight - 80) {
+      missionImage.style.opacity = 1;
+      missionImage.style.transform = 'scale(1)';
+    }
+  };
+
+  window.addEventListener('scroll', revealMission);
+</script>
+
+
+
+<section id="content">
+  <div class="section-title">
+    <h2>Content Categories</h2>
+    <p>What you can expect from our channel</p>
+  </div>
+
+  <div class="content-grid">
+    <div class="content-card">
+      <div class="icon">📰</div>
+      <h4>Current Affairs</h4>
+      <p>Up-to-date news, political updates, and important events affecting Sri Lanka and expatriates.</p>
+    </div>
+
+    <div class="content-card">
+      <div class="icon">🏛️</div>
+      <h4>National Awareness</h4>
+      <p>Insights about laws, civic duties, patriotism, and social responsibilities to educate citizens.</p>
+    </div>
+
+    <div class="content-card">
+      <div class="icon">🎙️</div>
+      <h4>Voice Explanations</h4>
+      <p>Clear audio narrations for easy understanding of complex government rules and welfare programs.</p>
+    </div>
+
+    <div class="content-card">
+      <div class="icon">📹</div>
+      <h4>Documentary Style</h4>
+      <p>In-depth video content with visual storytelling and real-life examples for immersive learning.</p>
+    </div>
+  </div>
+</section>
+<script>
+  const contentCards = document.querySelectorAll('.content-card');
+
+  const revealContent = () => {
+    contentCards.forEach(card => {
+      const top = card.getBoundingClientRect().top;
+      if (top < window.innerHeight - 80) {
+        card.style.opacity = 1;
+        card.style.transform = 'translateY(0)';
+      }
+    });
+  };
+
+  window.addEventListener('scroll', revealContent);
+</script>
+
+
+<section id="stats">
+  <div class="section-title">
+    <h2>Channel Stats</h2>
+    <p>Key numbers showing our growth & reach</p>
+  </div>
+
+  <div class="stats-grid">
+    <div class="stat-card">
+      <h3 class="counter" data-target="150">0</h3>
+      <p>Videos</p>
+    </div>
+
+    <div class="stat-card">
+      <h3 class="counter" data-target="50000">0</h3>
+      <p>Subscribers</p>
+    </div>
+
+    <div class="stat-card">
+      <h3 class="counter" data-target="1000000">0</h3>
+      <p>Views</p>
+    </div>
+  </div>
+</section>
+<script>
+  // Scroll Reveal
+  const statCards = document.querySelectorAll('.stat-card');
+
+  const revealStats = () => {
+    statCards.forEach(card => {
+      const top = card.getBoundingClientRect().top;
+      if (top < window.innerHeight - 80) {
+        card.style.opacity = 1;
+        card.style.transform = 'translateY(0)';
+      }
+    });
+  };
+  window.addEventListener('scroll', revealStats);
+
+  // Animated Counters
+  const counters = document.querySelectorAll('.counter');
+
+  const animateCounters = () => {
+    counters.forEach(counter => {
+      const updateCount = () => {
+        const target = +counter.getAttribute('data-target');
+        const count = +counter.innerText.replace(/,/g,'');
+        const increment = target / 200;
+
+        if(count < target){
+          counter.innerText = Math.ceil(count + increment).toLocaleString();
+          setTimeout(updateCount, 15);
+        } else {
+          counter.innerText = target.toLocaleString();
+        }
+      };
+      updateCount();
+    });
+  };
+
+  // Trigger counter when visible
+  let counterStarted = false;
+  window.addEventListener('scroll', () => {
+    const statsSection = document.getElementById('stats');
+    const top = statsSection.getBoundingClientRect().top;
+    if(top < window.innerHeight - 100 && !counterStarted){
+      animateCounters();
+      counterStarted = true;
+    }
+  });
+</script>
+
+
+<section id="contact">
+  <div class="section-title">
+    <h2>Contact</h2>
+    <p>Collaborate, share ideas, or send feedback</p>
+  </div>
+
+  <div class="contact-wrap">
+    <div class="contact-info">
+      <div class="info-card">
+        <h4>📧 Email</h4>
+        <p>riswarhasan@example.com</p>
+      </div>
+      <div class="info-card">
+        <h4>📞 Phone</h4>
+        <p>+94 77 123 4567</p>
+      </div>
+      <div class="info-card">
+        <h4>📍 Location</h4>
+        <p>Sri Lanka</p>
+      </div>
+    </div>
+
+    <form class="contact-form" onsubmit="return false">
+      <input type="text" placeholder="Your Name" required>
+      <input type="email" placeholder="Your Email" required>
+      <textarea rows="5" placeholder="Your Message"></textarea>
+      <button class="btn">Send Message</button>
+    </form>
+  </div>
+</section>
+<script>
+  // Scroll reveal
+  const infoCards = document.querySelectorAll('.info-card');
+  const contactForm = document.querySelector('.contact-form');
+
+  const revealContact = () => {
+    infoCards.forEach(card => {
+      const top = card.getBoundingClientRect().top;
+      if(top < window.innerHeight - 80){
+        card.style.opacity = 1;
+        card.style.transform = 'translateY(0)';
+      }
+    });
+
+    const formTop = contactForm.getBoundingClientRect().top;
+    if(formTop < window.innerHeight - 80){
+      contactForm.style.opacity = 1;
+      contactForm.style.transform = 'translateY(0)';
+    }
+  };
+
+  window.addEventListener('scroll', revealContact);
+
+  // Simple focus animation
+  const inputs = document.querySelectorAll('.contact-form input, .contact-form textarea');
+  inputs.forEach(input => {
+    input.addEventListener('focus', () => {
+      input.style.boxShadow = '0 0 8px var(--primary)';
+    });
+    input.addEventListener('blur', () => {
+      input.style.boxShadow = 'none';
+    });
+  });
+</script>
+
+<footer>
+  <div class="footer-wrap">
+    <div class="footer-left">
+      <h3>Riswar Hasan</h3>
+      <p>© 2025 | රටවිරු අපේ අයිතිය</p>
+      <p>Creating awareness, promoting rights & educating citizens</p>
+      <div class="contact-footer">
+        <p>📧 Email: mhmriswar77@gmail.com</p>
+        <p>📞 Phone: +94 718512240</p>
+      </div>
+    </div>
+
+    <div class="footer-center">
+      <h4>Quick Links</h4>
+      <ul>
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#videos">Videos</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-right">
+      <h4>Follow Us</h4>
+      <div class="socials">
+        <a href="https://www.youtube.com/@RiswarHasan" target="_blank">YouTube</a>
+        <a href="https://www.facebook.com/share/1a6wNCRaCc/" target="_blank">Facebook</a>
+        <a href="https://www.tiktok.com/@riswarhasan" target="_blank">tik tok</a>
+      </div>
+    </div>
+  </div>
+
+  <div class="footer-bottom">
+    <p>Designed & Developed by Riswar Hasan | All Rights Reserved</p>
+  </div>
+</footer>
+<script>
+  const footer = document.querySelector('footer');
+
+  const revealFooter = () => {
+    const top = footer.getBoundingClientRect().top;
+    if(top < window.innerHeight - 80){
+      footer.style.opacity = 1;
+      footer.style.transform = 'translateY(0)';
+    }
+  };
+
+  window.addEventListener('scroll', revealFooter);
+</script>
+
+
+<script>
+  function toggleMode() {
+    document.body.classList.toggle('light');
+  }
+</script>
+
+</body>
+</html>
